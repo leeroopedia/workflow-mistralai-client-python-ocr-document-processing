@@ -1,0 +1,3 @@
+# Sample document URLs for batch OCR processing
+# Lines starting with '#' are treated as comments
+https://arxiv.org/pdf/2310.06825.pdf

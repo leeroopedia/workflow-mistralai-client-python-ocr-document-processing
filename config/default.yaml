@@ -1,0 +1,31 @@
+# OCR Document Processing Configuration
+
+# Mistral OCR model identifier
+model: "mistral-ocr-latest"
+
+# Include base64-encoded images in OCR response
+include_image_base64: true
+
+# Maximum number of images to extract per document (null = no limit)
+image_limit: null
+
+# Minimum image dimension (width/height) in pixels to include (null = no minimum)
+image_min_size: null
+
+# Output format for extracted tables: "markdown" or null
+table_format: null
+
+# Whether to extract document headers
+extract_header: false
+
+# Whether to extract document footers
+extract_footer: false
+
+# Output settings
+output:
+  # Format: "json", "markdown", or "text"
+  format: "json"
+  # Indentation for JSON output
+  json_indent: 2
+  # Directory for saving output files (null = print to stdout)
+  directory: null
